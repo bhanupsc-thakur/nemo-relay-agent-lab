@@ -2,7 +2,8 @@
 
 **A production multi-turn agent harness built natively on [`NVIDIA/NeMo-Relay`](https://github.com/NVIDIA/NeMo-Relay) (`1.0.0rc7`) and NVIDIA NIM, empirically benchmarking client-side routing vs. KV-cache locality, token-efficient ATIF trace mining, adversarial verifier auditing, and closed-loop continual learning.**
 
-📊 **[Open the Interactive Executive Report](https://bhanupsc-thakur.github.io/nemo-relay-agent-lab/)** · 📄 **[Read the NeMo Relay Friction Log & Mini-PRD](docs/NEMO_RELAY_FRICTION_LOG_AND_PRD.md)**
+📊 **[Open the Interactive Executive Report](https://bhanupsc-thakur.github.io/nemo-relay-agent-lab/)** · 📄 **[Read the NeMo Relay Friction Log & Mini-PRD](docs/NEMO_RELAY_FRICTION_LOG_AND_PRD.md)**  
+🔗 **Companion NVIDIA NIM Labs:** [Voice NPC Agent Evals](https://github.com/bhanupsc-thakur/voice-npc-agent-evals) *(tool-loop harness, calibrated judge, warm Magpie TTS)* · [GenAI Agent Cost Router](https://github.com/bhanupsc-thakur/genai-agent-cost-router) *(cascading VLM verifier routing & pairwise A/B audit)*
 
 Built around a realistic stateful **Cloud Billing & Incident Ops Agent** (multi-turn tool execution loop, 7 tools, real mutable ledger state, indirect prompt injections embedded inside support tickets, and PII redaction) running live on **Nemotron 3.5 Lightning (30B-A3B)**, **Nemotron 3 Ultra (550B-A55B)**, and **Nemotron 3.5 Super-VL (120B-A12B)**.
 
